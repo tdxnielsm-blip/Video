@@ -1,0 +1,37 @@
+[
+  {
+    "id": "S01",
+    "file": "S01.mp3",
+    "durationMs": 10000,
+    "frames": 300,
+    "caption": "Caso #13 (30 casos TI): Caída en escaleras cargando portátil y monitor sin pasamanos — IbaguéTech Solutions S.A.S."
+  },
+  {
+    "id": "S02",
+    "file": "S02.mp3",
+    "durationMs": 14000,
+    "frames": 420,
+    "caption": "Hechos: Con ambas manos ocupadas, pisó un escalón liso sin cinta antideslizante y rodó 4 escalones (trauma en cadera y espalda)."
+  },
+  {
+    "id": "S03",
+    "file": "S03.mp3",
+    "durationMs": 15000,
+    "frames": 450,
+    "caption": "Causas raíz (Res. 1401/2007): Ambas manos ocupadas, escalón sin antideslizante y ausencia de protocolo de traslado entre pisos."
+  },
+  {
+    "id": "S04",
+    "file": "S04.mp3",
+    "durationMs": 14000,
+    "frames": 420,
+    "caption": "Controles: Carrito rodante, cinta antideslizante en escalones, pasamanos continuos y regla 'Una mano libre al pasamanos'."
+  },
+  {
+    "id": "S05",
+    "file": "S05.mp3",
+    "durationMs": 11000,
+    "frames": 330,
+    "caption": "Ninguna entrega vale una lesión: usa carrito auxiliar y mantén una mano en el pasamanos. Tyler Santos · Ficha 3458816."
+  }
+]
